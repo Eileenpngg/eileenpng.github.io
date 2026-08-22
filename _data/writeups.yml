@@ -4,4 +4,10 @@
 # category_slug must be one of: htb | oscp (controls badge colour)
 # =============================================
 
-# No posts yet — see writeups.html for the coming soon message
+- number: 1
+  title: "How I Passed OSCP On My First - And What I Would Do Differently"
+  url: "https://eileenpng.hashnode.dev/how-i-passed-oscp-on-my-first-and-what-i-would-do-differently"
+  category: OSCP
+  category_slug: oscp
+  date: "May 24, 2026"
+  excerpt: "I passed the OSCP in mid-2025 on my first attempt. I genuinely didn't expect that — when I signed up for the Learn-One subscription, I had no cybersecurity background and knew that the pass rate on the first try sits at around 30%. This post is about the months leading up to the exam, what the exam day felt like, and the stuff I wished someone told me before I started."
